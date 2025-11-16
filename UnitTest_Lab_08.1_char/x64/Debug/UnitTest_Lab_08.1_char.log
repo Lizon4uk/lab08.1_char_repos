@@ -1,0 +1,11 @@
+﻿  UnitTest_Lab_08.1_char.cpp
+C:\Users\lukal\source\repos\Lab_08.1_char\Lab_08.1_char\Lab_08.1_char.cpp(16,21): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest_Lab_08.1_char.cpp')
+  
+C:\Users\lukal\source\repos\Lab_08.1_char\Lab_08.1_char\Lab_08.1_char.cpp(25,21): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest_Lab_08.1_char.cpp')
+  
+C:\Users\lukal\source\repos\Lab_08.1_char\Lab_08.1_char\Lab_08.1_char.cpp(34,21): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/UnitTest_Lab_08.1_char.cpp')
+  
+  UnitTest_Lab_08.1_char.vcxproj -> C:\Users\lukal\source\repos\Lab_08.1_char\x64\Debug\UnitTest_Lab_08.1_char.dll
